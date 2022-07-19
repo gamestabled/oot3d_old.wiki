@@ -53,7 +53,7 @@ Data is extracted and included in the build as raw binary chunks. For some files
 
 # Rodata
 
-Rodata works the same as data, but probably less of the work has already been done for you. If you have rodata, even for actors, you will probably have to create the rodata section in `oot.ld` manually.
+Rodata works the same as data, but probably less of the work has already been done for you. If you have rodata, even for actors, you will probably have to edit `rodata_chunks.txt` and create the rodata section in `oot.ld` manually.
 
 # BSS
 
